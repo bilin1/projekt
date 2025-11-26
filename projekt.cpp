@@ -12,11 +12,17 @@ bool czy_pierwsza(int n) {
 int main() {
 	int x;
 	cin>>x;
+	
+	if (x<=0) {
+		cout<<"Liczba nie jest dodatnia"<<endl;
+	}
 	cout<<x<<endl;
+
 	if (czy_pierwsza(x)) {
 		cout<<"jest pierwsza"<<endl;
 	} else {
 		cout<<"nie jest pierwsza"<<endl;
 	}
+
 	return 0;
 }
